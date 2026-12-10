@@ -138,4 +138,4 @@ Only connected AI needs user secret configuration. Normal chart exploration requ
 - Mohammad Hassan
 - Mohammad Muneeb
 - Mohammad Umair Z
-- Mohammad Zaid Khan
+- Mohammed Zayid Khan
