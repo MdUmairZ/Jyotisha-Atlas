@@ -135,7 +135,10 @@ Only connected AI needs user secret configuration. Normal chart exploration requ
 
 ## Project team
 
-- Mohammad Hassan
-- Mohammad Muneeb
-- Mohammad Umair Z
-- Mohammed Zayid Khan
+| Team Member | Contribution |
+| :--- | :--- |
+| **Mohammed Hassaan** | **Frontend:** Built the responsive UI with React, TypeScript, Motion, and custom CSS. |
+| **Mohammad Muneeb** | |
+| **Mohammad Umair Z** | |
+| **Mohammed Zayid Khan** | |
+
