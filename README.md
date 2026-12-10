@@ -1,3 +1,5 @@
+![Jyotisha Atlas animated project header](docs/assets/readme-header.svg)
+
 # Jyotisha Atlas
 
 Jyotisha Atlas is a browser-based Vedic astrology learning tool. Create a birth chart, explore an interactive 3D observatory or birthplace horizon, and see how traditional interpretations relate to calculated placements.
@@ -130,3 +132,10 @@ Vite builds `dist/client` and copies the static assets from `public/`. The front
 React/TypeScript foundation; local NASA assets and cinematic scene; validated birth input; deterministic chart and selection; introductory readings and searchable knowledge retrieval; local chat plus optional LLM backend; browser-print report; automated engine/API checks and setup docs.
 
 Only connected AI needs user secret configuration. Normal chart exploration requires no key.
+
+## Project team
+
+- Mohammad Hassan
+- Mohammad Muneeb
+- Mohammad Umair Z
+- Mohammad Zaid Khan
